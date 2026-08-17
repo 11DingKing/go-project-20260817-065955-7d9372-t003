@@ -1,0 +1,11 @@
+{
+  "input_dir": "./testdata/images",
+  "manifest_file": "./testdata/artists.csv",
+  "output_dir": "./output",
+  "workers": 4,
+  "min_width": 0,
+  "min_height": 0,
+  "extensions": [".jpg", ".jpeg", ".png", ".gif"],
+  "dry_run": false,
+  "link_mode": false
+}
